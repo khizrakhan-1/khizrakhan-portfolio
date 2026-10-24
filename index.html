@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Khizra Khan — Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Scroll progress bar -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <!-- Cursor glow -->
+    <div class="cursor-glow" id="cursorGlow"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <a href="#home" class="logo">
+                <span class="logo-mark">KK</span>
+                <span class="logo-text">Khizra<span class="dot">.</span></span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#foundation">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#learning">Learning</a></li>
+            </ul>
+            <button class="menu-toggle" aria-label="menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-bg-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+        </div>
+
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span class="pulse-dot"></span> Available for opportunities
+                </div>
+                <h1>
+                    Hi, I'm <span class="gradient-text">Khizra Khan</span>
+                </h1>
+                <h2 class="typing-line">
+                    <span id="typedText"></span><span class="cursor-blink">|</span>
+                </h2>
+                <p class="summary">Motivated and detail-oriented IT graduate with a solid foundation in programming, problem solving, and front-end development.</p>
+
+                <div class="hero-cta">
+                    <a href="#projects" class="btn btn-primary magnetic">View My Work <i class="fas fa-arrow-right"></i></a>
+                    <a href="mailto:khizrakhan036@gmail.com" class="btn btn-ghost magnetic">Get In Touch</a>
+                </div>
+
+                <div class="contact-chips">
+                    <a href="tel:+923486531137" class="chip"><i class="fas fa-phone"></i> +92-3486531137</a>
+                    <span class="chip"><i class="fas fa-map-marker-alt"></i> Faisalabad Road, SKP</span>
+                    <a href="mailto:khizrakhan036@gmail.com" class="chip"><i class="fas fa-envelope"></i> khizrakhan036@gmail.com</a>
+                    <a href="https://linkedin.com/in/Khizra-Khann" target="_blank" class="chip"><i class="fab fa-linkedin"></i> LinkedIn</a>
+                </div>
+            </div>
+
+            <div class="hero-stats">
+                <div class="stat-card tilt">
+                    <h3 class="counter" data-target="15">0</h3>
+                    <p>Mockups Converted</p>
+                </div>
+                <div class="stat-card tilt">
+                    <h3 class="counter" data-target="25">0</h3>
+                    <p>UI Bugs Fixed</p>
+                </div>
+                <div class="stat-card tilt">
+                    <h3 class="counter" data-target="3">0</h3>
+                    <p>Major Projects</p>
+                </div>
+                <div class="stat-card tilt">
+                    <h3 class="counter" data-target="2">0</h3>
+                    <p>Certifications</p>
+                </div>
+            </div>
+        </div>
+
+        <a href="#foundation" class="scroll-hint" aria-label="scroll">
+            <span></span>
+        </a>
+    </section>
+
+    <!-- Foundation -->
+    <section id="foundation" class="section foundation-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">01 — Foundation</span>
+                <h2 class="section-title">A Strong Foundation in Technology</h2>
+            </div>
+            <div class="foundation-grid">
+                <div class="foundation-card tilt">
+                    <div class="foundation-icon"><i class="fas fa-code"></i></div>
+                    <h3>Programming Proficiency</h3>
+                    <p>A solid grasp of core programming principles and problem-solving techniques, ready to tackle complex challenges.</p>
+                </div>
+                <div class="foundation-card tilt">
+                    <div class="foundation-icon"><i class="fas fa-laptop-code"></i></div>
+                    <h3>Front-End Expertise</h3>
+                    <p>Passionate about crafting intuitive and engaging user interfaces, ensuring seamless user experiences.</p>
+                </div>
+                <div class="foundation-card tilt">
+                    <div class="foundation-icon"><i class="fas fa-graduation-cap"></i></div>
+                    <h3>Continuous Learner</h3>
+                    <p>Committed to staying abreast of emerging technologies and best practices in the dynamic world of software development.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section dark-bg skills-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">02 — Toolkit</span>
+                <h2 class="section-title">Technical Toolkit</h2>
+            </div>
+
+            <div class="skills-container">
+                <div class="toolkit-section tilt">
+                    <div class="toolkit-icon"><i class="fas fa-globe"></i></div>
+                    <h3 class="toolkit-title">Web Technologies</h3>
+                    <p class="toolkit-description">Proficient in HTML, CSS, and JavaScript for dynamic web experiences.</p>
+                    <div class="tech-tags">
+                        <span class="tech-tag"><i class="fab fa-html5"></i> HTML</span>
+                        <span class="tech-tag"><i class="fab fa-css3-alt"></i> CSS</span>
+                        <span class="tech-tag"><i class="fab fa-js-square"></i> JavaScript</span>
+                    </div>
+                </div>
+
+                <div class="toolkit-section tilt">
+                    <div class="toolkit-icon"><i class="fab fa-react"></i></div>
+                    <h3 class="toolkit-title">React Native</h3>
+                    <p class="toolkit-description">Intermediate skill in building cross-platform mobile applications.</p>
+                    <div class="tech-tags">
+                        <span class="tech-tag"><i class="fab fa-react"></i> React Native</span>
+                    </div>
+                </div>
+
+                <div class="toolkit-section tilt">
+                    <div class="toolkit-icon"><i class="fas fa-server"></i></div>
+                    <h3 class="toolkit-title">Node.js & Express.js</h3>
+                    <p class="toolkit-description">Basic understanding of back-end development for robust applications.</p>
+                    <div class="tech-tags">
+                        <span class="tech-tag"><i class="fab fa-node-js"></i> Node.js</span>
+                        <span class="tech-tag">Express.js</span>
+                    </div>
+                </div>
+
+                <div class="toolkit-section tilt">
+                    <div class="toolkit-icon"><i class="fas fa-database"></i></div>
+                    <h3 class="toolkit-title">SQL / MySQL</h3>
+                    <p class="toolkit-description">Competent in basic database queries and management.</p>
+                    <div class="tech-tags">
+                        <span class="tech-tag"><i class="fas fa-database"></i> SQL</span>
+                        <span class="tech-tag">MySQL</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section-header" style="margin-top: 80px;">
+                <span class="section-tag">Essential</span>
+                <h2 class="section-title">Tools I Use</h2>
+            </div>
+
+            <div class="tools-container">
+                <div class="tools-section tilt">
+                    <h3 class="tools-title">Git & GitHub</h3>
+                    <p class="tools-description">Version control and collaborative development.</p>
+                    <div class="tool-icons">
+                        <i class="fab fa-git-alt"></i>
+                        <i class="fab fa-github"></i>
+                    </div>
+                </div>
+
+                <div class="tools-section tilt">
+                    <h3 class="tools-title">VS Code & Android Studio</h3>
+                    <p class="tools-description">IDEs for efficient coding and mobile development.</p>
+                    <div class="tool-icons">
+                        <i class="fas fa-code"></i>
+                        <i class="fab fa-android"></i>
+                    </div>
+                </div>
+
+                <div class="tools-section tilt">
+                    <h3 class="tools-title">MS Office & PowerPoint</h3>
+                    <p class="tools-description">Intermediate proficiency for documentation and presentations.</p>
+                    <div class="tool-icons">
+                        <i class="fab fa-microsoft"></i>
+                        <i class="fas fa-file-powerpoint"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience" class="section experience-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">03 — Journey</span>
+                <h2 class="section-title">Work Experience</h2>
+            </div>
+
+            <div class="experience-header">
+                <div class="exp-company">
+                    <span class="exp-badge">Internship</span>
+                    <h3>React Native Developer @ Techling</h3>
+                    <p class="experience-period"><i class="far fa-calendar"></i> Nov 2025 – March 2026</p>
+                </div>
+            </div>
+
+            <div class="experience-timeline">
+                <div class="timeline-line"></div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"><i class="fas fa-paint-brush"></i></div>
+                    <div class="timeline-content tilt">
+                        <h3>Mockup Conversion</h3>
+                        <p>Successfully converted over 15 design mockups into high-quality, reusable React Native components, enhancing development efficiency.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"><i class="fas fa-bug"></i></div>
+                    <div class="timeline-content tilt">
+                        <h3>UI Bug Resolution</h3>
+                        <p>Identified and rectified front-end UI bugs across more than 25 screens, significantly boosting application performance and responsiveness.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"><i class="fas fa-users"></i></div>
+                    <div class="timeline-content tilt">
+                        <h3>Cross-Functional Collaboration</h3>
+                        <p>Worked closely with designers and developers to ensure visually consistent and fully functional mobile interfaces.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section dark-bg projects-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">04 — Work</span>
+                <h2 class="section-title">Featured Projects</h2>
+            </div>
+
+            <div class="projects-grid">
+                <!-- QuickFix -->
+                <div class="project-card featured-project tilt">
+                    <div class="project-glow"></div>
+                    <div class="project-top">
+                        <span class="project-badge"><i class="fas fa-star"></i> Featured</span>
+                        <span class="project-period">Jul 2024 – Nov 2025</span>
+                    </div>
+                    <h3 class="project-title">QuickFix</h3>
+                    <p class="project-description">A sophisticated mobile application designed to connect users with mechanics efficiently.</p>
+                    <ul class="project-list">
+                        <li><i class="fab fa-react"></i> React Native frontend for seamless UX</li>
+                        <li><i class="fab fa-node-js"></i> Node.js + Express.js backend APIs</li>
+                        <li><i class="fas fa-trophy"></i> Final Year Project — full-stack mobile</li>
+                    </ul>
+                    <div class="project-tags">
+                        <span>React Native</span>
+                        <span>Node.js</span>
+                        <span>Express</span>
+                    </div>
+                </div>
+
+                <!-- Blood Donation Network -->
+                <div class="project-card tilt">
+                    <div class="project-top">
+                        <span class="project-badge badge-alt"><i class="fas fa-heart"></i> Social Impact</span>
+                        <span class="project-period">Jul – Dec 2024</span>
+                    </div>
+                    <h3 class="project-title">Blood Donation Network</h3>
+                    <p class="project-description">A life-saving mobile platform that connects blood donors with patients in need, featuring real-time availability and location-based matching.</p>
+                    <ul class="project-list">
+                        <li><i class="fab fa-android"></i> Java + XML native Android app</li>
+                        <li><i class="fas fa-database"></i> SQL database for donors & requests</li>
+                        <li><i class="fas fa-university"></i> University project — mobile architecture</li>
+                    </ul>
+                    <div class="project-tags">
+                        <span>Java</span>
+                        <span>XML</span>
+                        <span>SQL</span>
+                    </div>
+                </div>
+
+                <!-- SkyCast Weather -->
+                <div class="project-card tilt">
+                    <div class="project-top">
+                        <span class="project-badge badge-alt"><i class="fas fa-cloud-sun"></i> Web App</span>
+                        <span class="project-period">Jun – Nov 2023</span>
+                    </div>
+                    <h3 class="project-title">SkyCast — Weather</h3>
+                    <p class="project-description">A dynamic weather application that delivers real-time forecasts, interactive maps, and severe weather alerts for any city worldwide.</p>
+                    <ul class="project-list">
+                        <li><i class="fas fa-code"></i> HTML, CSS, JS + OpenWeather API</li>
+                        <li><i class="fas fa-graduation-cap"></i> Core university project — async JS</li>
+                        <li><i class="fas fa-mobile-alt"></i> Responsive UI with auto-detection</li>
+                    </ul>
+                    <div class="project-tags">
+                        <span>JavaScript</span>
+                        <span>API</span>
+                        <span>CSS</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education & Certifications -->
+    <section id="education" class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">05 — Credentials</span>
+                <h2 class="section-title">Education & Certifications</h2>
+            </div>
+
+            <div class="education-grid">
+                <div class="card edu-card tilt">
+                    <div class="edu-icon"><i class="fas fa-graduation-cap"></i></div>
+                    <h3>BS Information Technology</h3>
+                    <p class="institution"><i class="fas fa-university"></i> University of Punjab, Lahore</p>
+                    <p class="education-period"><i class="far fa-calendar"></i> 2021 – 2025</p>
+                    <div class="relevant-courses">
+                        <h4>Relevant Coursework</h4>
+                        <div class="course-tags">
+                            <span>Web Technologies</span>
+                            <span>DSA</span>
+                            <span>Mobile App Dev</span>
+                            <span>Database Systems</span>
+                            <span>Software Eng.</span>
+                            <span>Project Mgmt.</span>
+                            <span>Cyber Security</span>
+                            <span>Data Science</span>
+                            <span>AI</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card cert-card tilt">
+                    <div class="edu-icon"><i class="fas fa-certificate"></i></div>
+                    <h3>Certifications</h3>
+                    <div class="certification-item">
+                        <i class="fab fa-react"></i>
+                        <div>
+                            <strong>React Native Fundamental</strong>
+                            <span>Alison — 2025</span>
+                        </div>
+                    </div>
+                    <div class="certification-item">
+                        <i class="fab fa-js-square"></i>
+                        <div>
+                            <strong>JavaScript Application Programming</strong>
+                            <span>Alison — 2024</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Continuous Learning -->
+    <section id="learning" class="section dark-bg learning-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">06 — Growth</span>
+                <h2 class="section-title">Continuous Learning</h2>
+            </div>
+
+            <div class="learning-grid">
+                <div class="learning-card tilt">
+                    <div class="learning-icon"><i class="fab fa-js-square"></i></div>
+                    <h3>JavaScript Mastery</h3>
+                    <p>Deepening understanding of advanced JavaScript concepts.</p>
+                    <div class="learn-progress"><span style="--w: 85%"></span></div>
+                </div>
+
+                <div class="learning-card tilt">
+                    <div class="learning-icon"><i class="fab fa-react"></i></div>
+                    <h3>React Native</h3>
+                    <p>Exploring new features and best practices in React Native.</p>
+                    <div class="learn-progress"><span style="--w: 75%"></span></div>
+                </div>
+
+                <div class="learning-card tilt">
+                    <div class="learning-icon"><i class="fas fa-network-wired"></i></div>
+                    <h3>API Integration</h3>
+                    <p>Enhancing skills in connecting applications with various APIs.</p>
+                    <div class="learn-progress"><span style="--w: 80%"></span></div>
+                </div>
+
+                <div class="learning-card tilt">
+                    <div class="learning-icon"><i class="fas fa-chart-line"></i></div>
+                    <h3>Modern Dev Practices</h3>
+                    <p>Staying updated with the latest development methodologies.</p>
+                    <div class="learn-progress"><span style="--w: 70%"></span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <span class="logo-mark">KK</span>
+                    <p>Building clean, user-focused digital experiences.</p>
+                </div>
+                <div class="footer-links">
+                    <a href="mailto:khizrakhan036@gmail.com" aria-label="email"><i class="fas fa-envelope"></i></a>
+                    <a href="https://linkedin.com/in/Khizra-Khann" target="_blank" aria-label="linkedin"><i class="fab fa-linkedin"></i></a>
+                    <a href="tel:+923486531137" aria-label="phone"><i class="fas fa-phone"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Khizra Khan. All rights reserved.</p>
+                <a href="#home" class="back-to-top" aria-label="back to top"><i class="fas fa-arrow-up"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
