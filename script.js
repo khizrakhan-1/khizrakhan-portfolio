@@ -93,7 +93,6 @@
         function tick(now) {
           const elapsed = now - start;
           const progress = Math.min(elapsed / duration, 1);
-          // Ease-out cubic
           const eased = 1 - Math.pow(1 - progress, 3);
           const current = Math.round(startValue + (target - startValue) * eased);
           el.textContent = current;
@@ -101,7 +100,7 @@
           if (progress < 1) {
             requestAnimationFrame(tick);
           } else {
-            el.textContent = target; // ensure exact final
+            el.textContent = target;
           }
         }
   
@@ -125,8 +124,6 @@
         );
         counterObserver.observe(counterSection);
       }
-    } else {
-      // Fallback: numbers are already correct in HTML
     }
   
   })();
